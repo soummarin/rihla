@@ -14,8 +14,26 @@
   <img src="https://img.shields.io/badge/Vite-5.4-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/shadcn%2Fui-Radix_UI-000000?style=for-the-badge&logo=radix-ui&logoColor=white" alt="shadcn/ui" />
+  <img src="https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Responsive-Mobile_First-success?style=for-the-badge" alt="Responsive" />
 </p>
+
+<p align="center">
+  🚀 <strong>Live Preview:</strong> <a href="https://rihla-swart.vercel.app" target="_blank"><strong>https://rihla-swart.vercel.app</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://rihla-swart.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/▶_Explore_Live_Site-D4AF37?style=for-the-badge&logoColor=black" alt="Explore Live Site" />
+  </a>
+</p>
+
+---
+
+## 🌐 Live Demo
+
+Experience the live application deployed on Vercel:  
+👉 **[https://rihla-swart.vercel.app](https://rihla-swart.vercel.app)**
 
 ---
 
@@ -164,7 +182,7 @@ npm install
 ```bash
 npm run dev
 ```
-Open [http://localhost:8080](http://localhost:8080) in your browser to view the application.
+Open [http://localhost:8080](http://localhost:8080) in your browser for local development, or test the live production build directly at [https://rihla-swart.vercel.app](https://rihla-swart.vercel.app).
 
 ### Available Scripts
 * `npm run dev` — Starts Vite dev server with Hot Module Replacement (HMR).
@@ -189,6 +207,7 @@ Open [http://localhost:8080](http://localhost:8080) in your browser to view the 
 Developed by a **Frontend Developer** specializing in high-performance React & TypeScript applications.
 
 * 💼 **Available for freelance projects & contracts**
+* 🔗 **Live Demo:** [https://rihla-swart.vercel.app](https://rihla-swart.vercel.app)
 * 📧 **Email:** [inassoummar05@gmail.com](mailto:inassoummar05@gmail.com)
 * 📱 **WhatsApp:** [+213 795 26 08 42](https://wa.me/213795260842)
 * 🌐 **GitHub:** [@your-github](https://github.com/)
