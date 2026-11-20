@@ -17,7 +17,16 @@ const Footer = () => (
         <div>
           <h4 className="font-display text-lg mb-4 text-gold">Liens rapides</h4>
           <ul className="space-y-2 text-sm text-primary-foreground/70">
-            {[["Vols & Réservations", "/vols"], ["Hôtels", "/hotels"], ["Voyages Organisés", "/voyages"], ["Umrah & Hajj", "/umrah"], ["Visa", "/visa"]].map(([label, to]) => (
+            {[
+              ["Accueil", "/"],
+              ["Vols & Réservations", "/vols"],
+              ["Hôtels", "/hotels"],
+              ["Voyages Organisés", "/voyages"],
+              ["Umrah & Hajj", "/umrah"],
+              ["Visa & Documents", "/visa"],
+              ["À propos", "/a-propos"],
+              ["Contact", "/contact"],
+            ].map(([label, to]) => (
               <li key={to}><Link to={to} className="hover:text-gold transition-colors">{label}</Link></li>
             ))}
           </ul>
@@ -25,8 +34,8 @@ const Footer = () => (
         <div>
           <h4 className="font-display text-lg mb-4 text-gold">Contact</h4>
           <ul className="space-y-3 text-sm text-primary-foreground/70">
-            <li className="flex items-center gap-2"><Phone className="h-4 w-4 text-gold" /> +213 555 123 456</li>
-            <li className="flex items-center gap-2"><Mail className="h-4 w-4 text-gold" /> contact@rihlavoyages.com</li>
+            <li className="flex items-center gap-2"><Phone className="h-4 w-4 text-gold" /> +213 795 26 08 42</li>
+            <li className="flex items-center gap-2"><Mail className="h-4 w-4 text-gold" /> inassoummar05@gmail.com</li>
             <li className="flex items-center gap-2"><MapPin className="h-4 w-4 text-gold" /> Alger, Algérie</li>
           </ul>
         </div>

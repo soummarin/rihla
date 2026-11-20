@@ -1,5 +1,4 @@
-import { motion } from "framer-motion";
-import { Clock, MapPin, Users, Calendar } from "lucide-react";
+import { Clock, MapPin, Users } from "lucide-react";
 import Layout from "@/components/Layout";
 import SectionTitle from "@/components/SectionTitle";
 import { Button } from "@/components/ui/button";
@@ -52,9 +51,9 @@ const Tours = () => (
   <Layout>
     <section className="gradient-navy section-padding">
       <div className="container-custom text-center">
-        <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-4xl md:text-5xl font-display font-bold text-primary-foreground mb-4">
+        <h1 className="text-4xl md:text-5xl font-display font-bold text-primary-foreground mb-4">
           Voyages <span className="text-gradient-gold">Organisés</span>
-        </motion.h1>
+        </h1>
         <p className="text-primary-foreground/70 max-w-xl mx-auto">Des circuits touristiques soigneusement conçus pour des expériences inoubliables</p>
       </div>
     </section>
@@ -62,13 +61,9 @@ const Tours = () => (
     <section className="section-padding bg-background">
       <div className="container-custom">
         <div className="space-y-8">
-          {tours.map((t, i) => (
-            <motion.div
+          {tours.map((t) => (
+            <div
               key={t.title}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.15 }}
               className="bg-card rounded-xl overflow-hidden border border-border card-hover flex flex-col lg:flex-row"
             >
               <div className="lg:w-2/5 h-64 lg:h-auto">
@@ -98,7 +93,7 @@ const Tours = () => (
                   </Button>
                 </div>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
       </div>

@@ -1,5 +1,4 @@
-import { motion } from "framer-motion";
-import { Star, Check, Moon } from "lucide-react";
+import { Check, Moon } from "lucide-react";
 import Layout from "@/components/Layout";
 import SectionTitle from "@/components/SectionTitle";
 import { Button } from "@/components/ui/button";
@@ -53,7 +52,7 @@ const Umrah = () => (
         <div className="absolute inset-0 bg-gradient-to-r from-navy/90 to-navy/60" />
       </div>
       <div className="relative container-custom px-4 sm:px-6 lg:px-8 text-center">
-        <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }}>
+        <div>
           <Moon className="h-16 w-16 text-gold mx-auto mb-6" />
           <h1 className="text-4xl md:text-5xl font-display font-bold text-primary-foreground mb-4">
             Umrah & <span className="text-gradient-gold">Hajj</span>
@@ -61,7 +60,7 @@ const Umrah = () => (
           <p className="text-primary-foreground/80 max-w-xl mx-auto text-lg">
             Accomplissez votre pèlerinage dans les meilleures conditions avec Rihla Voyages
           </p>
-        </motion.div>
+        </div>
       </div>
     </section>
 
@@ -70,35 +69,33 @@ const Umrah = () => (
       <div className="container-custom">
         <SectionTitle title="Nos Packages" subtitle="Des formules adaptées à tous les budgets" />
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {packages.map((p, i) => (
-            <motion.div
+          {packages.map((p) => (
+            <div
               key={p.name}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
-              className={`relative bg-card rounded-xl p-6 border card-hover ${p.popular ? "border-gold ring-2 ring-gold/30" : "border-border"}`}
+              className={`relative bg-card rounded-xl p-6 border card-hover flex flex-col justify-between ${p.popular ? "border-gold ring-2 ring-gold/30" : "border-border"}`}
             >
-              {p.popular && (
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold text-accent-foreground text-xs font-bold px-4 py-1 rounded-full">
-                  Populaire
-                </span>
-              )}
-              <h3 className="font-display font-bold text-xl mb-1 text-center">{p.name}</h3>
-              <p className="text-center text-muted-foreground text-sm mb-4">{p.duration}</p>
-              <p className="text-center text-3xl font-bold text-gold mb-6">{p.price}</p>
-              <ul className="space-y-2 mb-6">
-                {p.features.map((f) => (
-                  <li key={f} className="flex items-center gap-2 text-sm">
-                    <Check className="h-4 w-4 text-green-deep flex-shrink-0" />
-                    <span>{f}</span>
-                  </li>
-                ))}
-              </ul>
+              <div>
+                {p.popular && (
+                  <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold text-accent-foreground text-xs font-bold px-4 py-1 rounded-full">
+                    Populaire
+                  </span>
+                )}
+                <h3 className="font-display font-bold text-xl mb-1 text-center">{p.name}</h3>
+                <p className="text-center text-muted-foreground text-sm mb-4">{p.duration}</p>
+                <p className="text-center text-3xl font-bold text-gold mb-6">{p.price}</p>
+                <ul className="space-y-2 mb-6">
+                  {p.features.map((f) => (
+                    <li key={f} className="flex items-center gap-2 text-sm">
+                      <Check className="h-4 w-4 text-green-deep flex-shrink-0" />
+                      <span>{f}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
               <Button className={`w-full font-semibold ${p.popular ? "bg-gold text-accent-foreground hover:bg-gold-light" : "bg-primary text-primary-foreground hover:bg-navy-light"}`} onClick={() => openReservation(`Package Umrah ${p.name} – ${p.duration}`)}>
                 Réserver
               </Button>
-            </motion.div>
+            </div>
           ))}
         </div>
       </div>
@@ -109,13 +106,9 @@ const Umrah = () => (
       <div className="container-custom">
         <SectionTitle title="Comment ça marche ?" subtitle="Les étapes pour réaliser votre Umrah" light />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {steps.map((s, i) => (
-            <motion.div
+          {steps.map((s) => (
+            <div
               key={s.num}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.15 }}
               className="text-center"
             >
               <div className="w-16 h-16 rounded-full gradient-gold flex items-center justify-center mx-auto mb-4 text-2xl font-bold text-accent-foreground">
@@ -123,7 +116,7 @@ const Umrah = () => (
               </div>
               <h3 className="font-display font-bold text-lg text-primary-foreground mb-2">{s.title}</h3>
               <p className="text-primary-foreground/70 text-sm">{s.desc}</p>
-            </motion.div>
+            </div>
           ))}
         </div>
       </div>

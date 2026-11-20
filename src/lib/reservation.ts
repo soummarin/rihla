@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "213555123456";
+const WHATSAPP_NUMBER = "213795260842";
 
 export const openReservation = (subject: string) => {
   const message = encodeURIComponent(
