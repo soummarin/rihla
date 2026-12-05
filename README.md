@@ -1,4 +1,4 @@
-# ✈️ Rihla Voyages — Premium Travel & Tourism Web Platform
+# Rihla Voyages — Premium Travel & Tourism Web Platform
 
 <p align="center">
   <img src="src/assets/hero-travel.jpg" alt="Rihla Voyages Banner" width="100%" style="border-radius: 12px; max-height: 400px; object-fit: cover;" />
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  🚀 <strong>Live Preview:</strong> <a href="https://rihla-swart.vercel.app" target="_blank"><strong>https://rihla-swart.vercel.app</strong></a>
+  <strong>Live Preview:</strong> <a href="https://rihla-swart.vercel.app" target="_blank"><strong>https://rihla-swart.vercel.app</strong></a>
 </p>
 
 <p align="center">
@@ -30,14 +30,14 @@
 
 ---
 
-## 🌐 Live Demo
+## Live Demo
 
 Experience the live application deployed on Vercel:  
-👉 **[https://rihla-swart.vercel.app](https://rihla-swart.vercel.app)**
+ **[https://rihla-swart.vercel.app](https://rihla-swart.vercel.app)**
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 **Rihla Voyages** is a production-grade frontend web application tailored for modern travel and tourism businesses. Designed with a luxury aesthetic (Navy & Gold palette with subtle geometric patterns), it delivers a fast, frictionless user experience focused on **customer conversion**, **seamless navigation**, and **direct lead generation**.
 
@@ -45,54 +45,54 @@ This project demonstrates professional frontend engineering practices: clean com
 
 ---
 
-## ✨ Key Features & Pages
+## Key Features & Pages
 
-### 1. 🏠 Homepage (`/`)
+### 1. Homepage (`/`)
 * **Hero Section:** High-impact visual landing with prominent call-to-actions.
 * **Services Grid:** Overview of all travel agency offerings with smooth hover states and quick navigation.
 * **Featured Destinations:** Visual cards showcasing top destinations (Istanbul, Kuala Lumpur, Paris, Marrakech) with starting prices.
 * **Client Testimonials:** Social proof section highlighting authentic customer satisfaction.
 * **Conversion CTA:** Direct funnel encouraging visitors to start planning their trip.
 
-### 2. 🛫 Flights & Reservations (`/vols`)
+### 2. Flights & Reservations (`/vols`)
 * **Flight Search Engine:** Interactive search bar filtering by departure city, arrival city, date, and passenger count.
 * **Popular Routes:** Pre-configured competitive routes with airlines, travel duration, and prices in Algerian Dinar (DZD).
 * **Instant Fallback & Custom Quotes:** If a direct route is not found, provides an instant customized quote request.
 * **One-Click Reservation:** Connects flight selections directly to WhatsApp with pre-filled booking details.
 
-### 3. 🏨 Hotels & Accommodations (`/hotels`)
+### 3. Hotels & Accommodations (`/hotels`)
 * **Live Search & Filter:** Instant search by hotel name or city combined with a star-rating filter (3★, 4★, 5★).
 * **Detailed Hotel Cards:** Displays imagery, location tags, star badges, price per night, and included amenities (Spa, Wi-Fi, Pool, Gym).
 * **Zero-Delay Rendering:** Fluid filtering without layout jumps or laggy animations.
 
-### 4. 🗺️ Organized Tours (`/voyages`)
+### 4. Organized Tours (`/voyages`)
 * **Curated Travel Circuits:** Multi-destination packages (Turkey, Malaysia, France, Morocco) with detailed itineraries.
 * **Package Highlights:** Group size limits, duration, included flights, hotel classifications, and meal plans.
 * **Instant Booking Action:** Direct inquiry trigger carrying tour specifics to the agency booking agent.
 
-### 5. 🕋 Umrah & Hajj Services (`/umrah`)
+### 5. Umrah & Hajj Services (`/umrah`)
 * **Tiered Pilgrimage Packages:** Formats tailored to different budgets (Économique, Standard, VIP, Spécial Ramadan).
 * **Package Inclusions:** Clear checklists showing visa support, hotel proximity to the Haram, religious guides, and transfers.
 * **How It Works (4 Steps):** Visual roadmap explaining registration, document validation, visa issuance, and departure.
 
-### 6. 📋 Visa & Document Processing (`/visa`)
+### 6. Visa & Document Processing (`/visa`)
 * **Country Requirements Guide:** Clear breakdown of visa types, processing times, and required documentation for key destinations (Schengen, Turkey, Saudi Arabia, UAE, Malaysia, Morocco).
 * **Interactive Visa Application Form:** Controlled form with instant user feedback via Sonner toast notifications.
 * **Direct Channel Support:** Quick toggle between form submission and instant WhatsApp consultation.
 
-### 7. ℹ️ About Us (`/a-propos`)
+### 7. About Us (`/a-propos`)
 * **Agency Story & Milestones:** Company background highlighting over 10 years of expertise and 15,000+ satisfied travelers.
 * **Core Values & Trust Factors:** Trust, Passion, Expertise, and Quality.
 * **Team Showcase:** Key executives and department leaders.
 
-### 8. 📞 Contact & Inquiries (`/contact`)
+### 8. Contact & Inquiries (`/contact`)
 * **Direct Communication Channels:** Phone, Email, WhatsApp Business, Physical Address, and Operating Hours.
 * **Embedded Google Maps:** Location preview in Algiers (Didouche Mourad).
 * **Interactive Message Form:** Validated contact form with instant submission confirmation.
 
 ---
 
-## 🛠️ Tech Stack & Engineering Highlights
+## Tech Stack & Engineering Highlights
 
 | Category | Technologies | Description |
 | :--- | :--- | :--- |
@@ -108,7 +108,7 @@ This project demonstrates professional frontend engineering practices: clean com
 
 ---
 
-## ⚡ UX & Performance Optimizations
+## UX & Performance Optimizations
 
 1. **Instant Page Mounts:** Removed delayed, staggered entrance animations that caused perceived latency between page switches. All critical page elements are immediately visible upon navigation.
 2. **Scroll Position Restoration (`ScrollToTop`):** Automatically resets the window scroll position to top whenever navigating between pages, preventing confusing mid-page landing states.
@@ -118,7 +118,7 @@ This project demonstrates professional frontend engineering practices: clean com
 
 ---
 
-## 📁 Project Directory Structure
+## Project Directory Structure
 
 ```text
 rihla/
@@ -157,7 +157,7 @@ rihla/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 Make sure you have Node.js (version 18 or higher) installed:
@@ -193,7 +193,7 @@ Open [http://localhost:8080](http://localhost:8080) in your browser for local de
 
 ---
 
-## 💼 Why This Project Stands Out for Freelance Clients
+## Why This Project Stands Out for Freelance Clients
 
 * **Business-Ready Conversion Architecture:** Designed specifically to turn website visitors into qualified leads through direct WhatsApp reservations and structured forms.
 * **Clean Code & Maintainability:** Modular TypeScript structure that can easily be extended or integrated with a headless CMS (Strapi, Sanity), Firebase, or a custom REST/GraphQL backend.
@@ -202,18 +202,18 @@ Open [http://localhost:8080](http://localhost:8080) in your browser for local de
 
 ---
 
-## 👤 Author & Freelance Inquiries
+## Author & Freelance Inquiries
 
 Developed by a **Frontend Developer** specializing in high-performance React & TypeScript applications.
 
-* 💼 **Available for freelance projects & contracts**
-* 🔗 **Live Demo:** [https://rihla-swart.vercel.app](https://rihla-swart.vercel.app)
-* 📧 **Email:** [inassoummar05@gmail.com](mailto:inassoummar05@gmail.com)
-* 📱 **WhatsApp:** [+213 795 26 08 42](https://wa.me/213795260842)
-* 🌐 **GitHub:** [@your-github](https://github.com/)
+* **Available for freelance projects & contracts**
+* **Live Demo:** [https://rihla-swart.vercel.app](https://rihla-swart.vercel.app)
+* **Email:** [inassoummar05@gmail.com](mailto:inassoummar05@gmail.com)
+* **WhatsApp:** [+213 795 26 08 42](https://wa.me/213795260842)
+* **GitHub:** [@your-github](https://github.com/)
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
