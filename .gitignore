@@ -19,8 +19,6 @@ bun.lockb
 Thumbs.db
 
 # env files
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -33,3 +31,8 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+
+# Secrets: only the template is tracked
+.env
+.env.*
+!.env.example

@@ -35,11 +35,15 @@
 Experience the live application deployed on Vercel:  
  **[https://rihla-swart.vercel.app](https://rihla-swart.vercel.app)**
 
+![Home, flights, hotels and Umrah pages](docs/demo/demo.gif)
+
+The agency and its offers are sample content.
+
 ---
 
 ## Project Overview
 
-**Rihla Voyages** is a production-grade frontend web application tailored for modern travel and tourism businesses. Designed with a luxury aesthetic (Navy & Gold palette with subtle geometric patterns), it delivers a fast, frictionless user experience focused on **customer conversion**, **seamless navigation**, and **direct lead generation**.
+**Rihla Voyages** is a demo frontend web application tailored for modern travel and tourism businesses. Designed with a luxury aesthetic (Navy & Gold palette with subtle geometric patterns), it delivers a fast, frictionless user experience focused on **customer conversion**, **seamless navigation**, and **direct lead generation**.
 
 This project demonstrates professional frontend engineering practices: clean component separation, strict TypeScript types, real-time client-side search and filtering, custom theme tokens, and direct booking flows integrated with WhatsApp and modern interactive forms.
 
@@ -169,7 +173,7 @@ npm -v
 ### Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/rihla.git
+git clone https://github.com/soummarin/rihla.git
 cd rihla
 ```
 
